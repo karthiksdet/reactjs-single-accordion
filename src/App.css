@@ -1,0 +1,24 @@
+/* Center accordion on page */
+.container {
+  width: 400px;
+  margin: 100px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Accordion header */
+.accordion-header {
+  background-color: #007bff;
+  color: white;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Accordion content */
+.accordion-content {
+  background-color: #f1f1f1;
+  padding: 15px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  border-radius: 5px;
+}
